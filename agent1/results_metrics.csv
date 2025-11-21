@@ -1,0 +1,10 @@
+Metric,Value
+Exact Match Accuracy,0.0841
+Execution Accuracy,0.3095
+Parsing Success Rate,1.0000
+BLEU Score,0.2097
+SELECT Clause Accuracy,0.2776
+FROM Clause Accuracy,0.5648
+WHERE Clause Accuracy,0.1568
+JOIN Accuracy,0.4976
+GROUP_BY/ORDER_BY Accuracy,0.1095
